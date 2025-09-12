@@ -1,0 +1,231 @@
+/*
+ * =========================================
+ * TEMA FINAL SYNCWAVE (REFINADO)
+ * =========================================
+ */
+
+/* 1. Regras de base com fundo sólido */
+body {
+  background-color: #1e0229;
+  color: #fafafa;
+  font-family: "Itim", cursive;
+  animation: fadeInPage 0.6s ease-out forwards;
+}
+
+/* Helper class para centralizar conteúdo na página */
+.body-centered {
+  display: flex;
+  align-items: center;
+  min-height: 100vh; /* Garante que o corpo ocupe no mínimo 100% da altura da tela */
+}
+
+/* 2. Estilo do Botão Neon */
+.neon-btn {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+  color: #39FF14;
+  border: 3px solid #39FF14;
+  padding: 14px 28px;
+  border-radius: 12px;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.3), 0 0 29px #39FF14;
+  box-shadow: inset 0 0 24px #39FF14, 0 0 24px #39FF14;
+  position: relative;
+  cursor: pointer;
+  background-color: transparent;
+  transition: color 100ms linear, text-shadow 100ms linear;
+}
+
+.neon-btn::before {
+  pointer-events: none;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #39FF14;
+  left: 0;
+  top: 120%;
+  transform: perspective(64px) rotateX(40deg) scale(1, 0.35);
+  filter: blur(28px);
+  opacity: 0.7;
+  transition: opacity 100ms linear;
+}
+
+.neon-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #39FF14;
+  box-shadow: 0 0 64px 16px #39FF14;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 100ms linear;
+}
+
+/* EFEITO DE HOVER CORRIGIDO */
+.neon-btn:hover,
+.neon-btn:focus,
+label.neon-btn:hover {
+  color: #1e0229;
+  text-shadow: none;
+}
+
+.neon-btn:hover::after,
+.neon-btn:focus::after,
+label.neon-btn:hover::after {
+  opacity: 1;
+}
+
+.neon-btn:hover::before,
+.neon-btn:focus::before,
+label.neon-btn:hover::before {
+  opacity: 1;
+}
+
+/* 3. Estilos para Formulários */
+.form-theme {
+  width: 100%;
+  max-width: 450px;
+  padding: 2rem;
+  margin: auto;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 1rem;
+}
+
+.form-theme .form-control {
+  background-color: rgba(43, 34, 48, 0.5);
+  border-color: #810CA8;
+  color: #fafafa;
+}
+
+.form-theme .form-control:focus {
+  background-color: rgba(43, 34, 48, 0.5);
+  border-color: #39FF14;
+  color: #fafafa;
+  box-shadow: 0 0 15px rgba(57, 255, 20, 0.5);
+}
+
+.form-theme label {
+  color: #39FF14;
+}
+
+.form-theme a {
+ color: #F08A5D;
+}
+
+/* 4. Estilo para as abas (tabs) */
+.nav-pills .nav-link {
+    color: #ccc;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    font-size: 20px;
+    transition: all 0.2s ease-in-out;
+}
+
+.nav-pills .nav-link.active {
+    color: #39FF14;
+    background-color: transparent;
+    border-bottom-color: #39FF14;
+    text-shadow: 0 0 8px rgba(57, 255, 20, 0.5);
+}
+
+.nav-pills .nav-link:not(.active):hover {
+    color: #fafafa;
+    border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+
+/* 5. Estilo para a lista refinada de salas */
+.room-list-item {
+    background-color: transparent;
+    border-color: rgba(57, 255, 20, 0.1);
+    transition: all 0.2s ease-in-out;
+}
+
+.room-list-item:hover {
+    background-color: rgba(57, 255, 20, 0.05);
+    border-color: #39FF14;
+    transform: scale(1.02);
+}
+
+.room-list-item .room-name {
+    font-size: 1.25rem;
+}
+
+.room-list-item .room-code-tag {
+  font-family: monospace;
+  font-size: 1rem;
+  color: #14fff1;
+}
+
+/* 6. Animação de Fade-in */
+@keyframes fadeInPage {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Adicionar no final do arquivo style.css */
+
+/* Versão vermelha do botão neon para ações perigosas */
+.neon-btn-danger {
+  color: #FF1439; /* Vermelho neon */
+  border: 3px solid #FF1439;
+  padding: 14px 28px;
+  border-radius: 12px;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.3), 0 0 29px #FF1439;
+  box-shadow: inset 0 0 24px #FF1439, 0 0 24px #FF1439;
+  position: relative;
+  cursor: pointer;
+  background-color: transparent;
+  transition: color 100ms linear, text-shadow 100ms linear;
+}
+
+.neon-btn-danger::before {
+  pointer-events: none;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #FF1439;
+  left: 0;
+  top: 120%;
+  transform: perspective(64px) rotateX(40deg) scale(1, 0.35);
+  filter: blur(28px);
+  opacity: 0.7;
+  transition: opacity 100ms linear;
+}
+
+.neon-btn-danger::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #FF1439;
+  box-shadow: 0 0 64px 16px #FF1439;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 100ms linear;
+}
+
+.neon-btn-danger:hover,
+.neon-btn-danger:focus {
+  color: #1e0229; /* Cor do fundo */
+  text-shadow: none;
+}
+
+.neon-btn-danger:hover::after,
+.neon-btn-danger:focus::after {
+  opacity: 1;
+}
+
+.neon-btn-danger:hover::before,
+.neon-btn-danger:focus::before {
+  opacity: 1;
+}

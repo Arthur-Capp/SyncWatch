@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SyncWatch | Watch Together</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    
+    <link href="/syncwatch_pro/public/assets/css/landing.css" rel="stylesheet">
+</head>
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-gradient-to-b from-black/50 to-transparent py-4 px-6 fixed w-full z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="itim-font text-2xl font-bold text-white flex items-center">
+                <span class="glow-text">Sync</span><span class="text-accent">Watch</span>
+            </a>
+            <div class="flex items-center space-x-4">
+                <a href="login.html" class="neon-btn">Login</a>
+                <a href="register.html" class="neon-btn neon-btn-primary">Registrar</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div id="vanta-bg" class="absolute inset-0"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/70 to-transparent"></div>
+        <div class="container mx-auto px-6 relative z-10 text-center" data-aos="fade-up">
+            <h1 class="itim-font text-5xl md:text-7xl font-bold mb-6">
+                <span class="glow-text">Assista</span> Junto, <span class="text-accent">Em Qualquer Lugar</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto">
+                SyncWatch traz a experiencia de cinema para o seu espaço digital . Crie salas , convide amigos, e aproveite um streaming sincronizado.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="login.html" class="neon-btn neon-btn-primary pulse px-8 py-4 text-lg">
+                    Criar Sala
+                </a>
+                <a href="login.html" class="neon-btn px-8 py-4 text-lg">
+                    Entrar Em Uma Sala
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-gradient-to-b from-black/50 to-transparent">
+        <div class="container mx-auto px-6">
+            <h2 class="itim-font text-4xl text-center mb-16" data-aos="fade-up">
+                <span class="text-accent">Features</span> Que Brilham
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="card-glass p-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="users" class="text-accent w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Sincronização em Tempo Real</h3>
+                    <p class="text-gray-300">
+                        Com a nossa sincronia perfeita, todo mundo assiste juntinho e na mesma hora. Que nem no cinema!
+                    </p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="card-glass p-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="message-square" class="text-accent w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Chat Integrado</h3>
+                    <p class="text-gray-300">
+                        Reaja e comente com seus amigos em tempo real, sem precisar sair do player.
+                    </p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="card-glass p-8" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="video" class="text-accent w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">100% Gratuíto</h3>
+                    <p class="text-gray-300">
+                        Garantimos 100% de gratuídade no nosso sistema, quem paga são os patrocinadores!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-b from-transparent to-black/50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="itim-font text-4xl mb-8" data-aos="fade-up">
+                Pronto para <span class="text-accent">Começar a Assistir</span>?
+            </h2>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                Faça como milhares de pessoas e venha curtir sessões de vídeo em perfeita sincronia todos os dias!
+            </p>
+            <div data-aos="fade-up" data-aos-delay="200">
+                <a href="#" class="neon-btn neon-btn-primary px-10 py-4 text-lg inline-block">
+                    Comecar - É Gratuíto
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black/50 py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="itim-font text-2xl font-bold text-white mb-6 md:mb-0">
+                    <span class="glow-text">Sync</span><span class="text-accent">Watch</span>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-accent transition">
+                        <i data-feather="twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-accent transition">
+                        <i data-feather="instagram"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-accent transition">
+                        <i data-feather="github"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between">
+                <p class="text-gray-500 mb-4 md:mb-0">
+                    &copy; 2025 SyncWatch. Todos os direitos reservados.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-accent transition">Privacidade</a>
+                    <a href="#" class="text-gray-400 hover:text-accent transition">Termos</a>
+                    <a href="#" class="text-gray-400 hover:text-accent transition">Contrato</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <script src="/syncwatch_pro/public/assets/js/landing.js"></script>
+
+</body>
+</html>

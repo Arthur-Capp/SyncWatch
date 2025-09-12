@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SyncWatch | Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="/syncwatch_pro/public/assets/css/landing.css" rel="stylesheet">
+
+</head>
+<body>
+    <div class="auth-container min-h-screen flex items-center justify-center p-4">
+        <div class="card-glass max-w-md w-full p-8 relative z-10">
+            <div class="text-center mb-8">
+                <h1 class="itim-font text-3xl font-bold mb-2">
+                    <span class="glow-text">Sync</span><span class="text-accent">Watch</span>
+                </h1>
+                <p class="text-gray-400">Bem-vindo de volta! Faça login para continuar.</p>
+            </div>
+            
+            <form action="../src/Handlers/login.php" method="POST">
+                <div class="mb-6">
+                    <label for="username" class="block text-gray-300 mb-2">Usuário</label>
+                    <input type="text" id="username" name="username" class="neon-input w-full" placeholder="Seu usuário" required>
+                </div>
+                
+                <div class="mb-6">
+                    <label for="password" class="block text-gray-300 mb-2">Senha</label>
+                    <input type="password" id="password" name="password" class="neon-input w-full" placeholder="••••••••" required>
+                </div>
+                
+                <button type="submit" class="neon-btn neon-btn-primary w-full py-3 mb-4">
+                    Login
+                </button>
+                
+                <div class="text-center text-gray-400">
+                    Não tem conta? 
+                    <a href="register.html" class="text-accent hover:underline">Registre-se</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        // Inicia as bibliotecas. Colocar o JS aqui simplifica a depuração.
+        AOS.init();
+        feather.replace();
+    </script>
+</body>
+</html>
